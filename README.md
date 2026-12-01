@@ -14,9 +14,7 @@
 ## Installation  
 Download and install latest release tar.gz file from [releases page](https://github.com/realdigger/SMF-Yandex-Garland/releases).
 
-For SMF 2.0 use PHP 5.4 or newer. For SMF 2.1 use PHP 7.1 or newer. To update from 1.3.3, uninstall the old package in Package Manager, then install the new one. The four settings are retained.
-
-On SMF 2.0 forums using Windows-1251, the Russian installation notes require PHP default_charset to match Windows-1251.
+For SMF 2.0 use PHP 5.4 or newer. For SMF 2.1 use PHP 7.1 or newer.
 
 ## Description
 Musical Christmas garland for SMF. Using JS code from https://github.com/bybelov/new-year-garland  
@@ -35,9 +33,7 @@ Audio requires a browser with Web Audio support.
 ## Установка    
 Загрузите и установите файл tar.gz актуальной версии со [страницы загрузок](https://github.com/realdigger/SMF-Yandex-Garland/releases).
 
-Для SMF 2.0 нужен PHP 5.4 или новее, для SMF 2.1 — PHP 7.1 или новее. При обновлении с 1.3.3 сначала удалите старый пакет через менеджер пакетов, затем установите новый. Четыре параметра сохраняются.
-
-На форумах SMF 2.0 в Windows-1251 русский текст установки отображается, если default_charset в PHP также установлен в Windows-1251.
+Для SMF 2.0 нужен PHP 5.4 или новее, для SMF 2.1 — PHP 7.1 или новее.
 
 ## Описание
 Новогодняя музыкальная гирлянда от Яндекса. Использован код JS из https://github.com/bybelov/new-year-garland  

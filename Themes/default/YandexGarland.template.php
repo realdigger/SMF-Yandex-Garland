@@ -1,25 +1,25 @@
 <?php
 
-/*******************************************
- * YandexGarland
- * Version 1.3
- * © mamavrn.ru
- * License - http://creativecommons.org/licenses/by-sa/3.0/ CC BY-SA 3.0
- ********************************************
- * YandexGarland.template.php
- *******************************************/
+/**
+ * YandexGarland â€” Theme layers for the garland and legacy Credits
+ *
+ * @package YandexGarland
+ * @version 1.3.4
+ * @copyright mamavrn.ru
+ * @link https://github.com/realdigger/SMF-Yandex-Garland
+ * @license https://creativecommons.org/licenses/by-sa/3.0/ CC BY-SA 3.0
+ */
 
 function template_yandex_garland_above()
 {
 
     global $context;
 
-    echo $context['js_boardurl'], '
-
-<div class="b-page_newyear">
-	<div class="b-page__content">
-	<i class="b-head-decor">
-		<i class="b-head-decor__inner b-head-decor__inner_n1">
+    $garland = $context['yandex_garland'];
+    echo '
+<div class="yandex-garland" aria-hidden="true" data-audio-url="', $garland['audio_url'], '" data-sound="', $garland['sound'], '" data-keyboard="', $garland['keyboard'], '">
+    <div class="b-head-decor">
+		<div class="b-head-decor__inner b-head-decor__inner_n1">
 		  <div class="b-ball b-ball_n1 b-ball_bounce" data-note="0"><div class="b-ball__right"></div><div class="b-ball__i"></div></div>
 		  <div class="b-ball b-ball_n2 b-ball_bounce" data-note="1"><div class="b-ball__right"></div><div class="b-ball__i"></div></div>
 		  <div class="b-ball b-ball_n3 b-ball_bounce" data-note="2"><div class="b-ball__right"></div><div class="b-ball__i"></div></div>
@@ -35,8 +35,8 @@ function template_yandex_garland_above()
 		  <div class="b-ball b-ball_i4"><div class="b-ball__right"></div><div class="b-ball__i"></div></div>
 		  <div class="b-ball b-ball_i5"><div class="b-ball__right"></div><div class="b-ball__i"></div></div>
 		  <div class="b-ball b-ball_i6"><div class="b-ball__right"></div><div class="b-ball__i"></div></div>
-		</i>
-		<i class="b-head-decor__inner b-head-decor__inner_n2">
+		</div>
+		<div class="b-head-decor__inner b-head-decor__inner_n2">
 		  <div class="b-ball b-ball_n1 b-ball_bounce" data-note="9"><div class="b-ball__right"></div><div class="b-ball__i"></div></div>
 		  <div class="b-ball b-ball_n2 b-ball_bounce" data-note="10"><div class="b-ball__right"></div><div class="b-ball__i"></div></div>
 		  <div class="b-ball b-ball_n3 b-ball_bounce" data-note="11"><div class="b-ball__right"></div><div class="b-ball__i"></div></div>
@@ -52,8 +52,8 @@ function template_yandex_garland_above()
 		  <div class="b-ball b-ball_i4"><div class="b-ball__right"></div><div class="b-ball__i"></div></div>
 		  <div class="b-ball b-ball_i5"><div class="b-ball__right"></div><div class="b-ball__i"></div></div>
 		  <div class="b-ball b-ball_i6"><div class="b-ball__right"></div><div class="b-ball__i"></div></div>
-		</i>
-		<i class="b-head-decor__inner b-head-decor__inner_n3">
+		</div>
+		<div class="b-head-decor__inner b-head-decor__inner_n3">
 		  <div class="b-ball b-ball_n1 b-ball_bounce" data-note="18"><div class="b-ball__right"></div><div class="b-ball__i"></div></div>
 		  <div class="b-ball b-ball_n2 b-ball_bounce" data-note="19"><div class="b-ball__right"></div><div class="b-ball__i"></div></div>
 		  <div class="b-ball b-ball_n3 b-ball_bounce" data-note="20"><div class="b-ball__right"></div><div class="b-ball__i"></div></div>
@@ -69,8 +69,8 @@ function template_yandex_garland_above()
 		  <div class="b-ball b-ball_i4"><div class="b-ball__right"></div><div class="b-ball__i"></div></div>
 		  <div class="b-ball b-ball_i5"><div class="b-ball__right"></div><div class="b-ball__i"></div></div>
 		  <div class="b-ball b-ball_i6"><div class="b-ball__right"></div><div class="b-ball__i"></div></div>
-		</i>
-		<i class="b-head-decor__inner b-head-decor__inner_n4">
+		</div>
+		<div class="b-head-decor__inner b-head-decor__inner_n4">
 		  <div class="b-ball b-ball_n1 b-ball_bounce" data-note="27"><div class="b-ball__right"></div><div class="b-ball__i"></div></div>
 		  <div class="b-ball b-ball_n2 b-ball_bounce" data-note="28"><div class="b-ball__right"></div><div class="b-ball__i"></div></div>
 		  <div class="b-ball b-ball_n3 b-ball_bounce" data-note="29"><div class="b-ball__right"></div><div class="b-ball__i"></div></div>
@@ -86,8 +86,8 @@ function template_yandex_garland_above()
 		  <div class="b-ball b-ball_i4"><div class="b-ball__right"></div><div class="b-ball__i"></div></div>
 		  <div class="b-ball b-ball_i5"><div class="b-ball__right"></div><div class="b-ball__i"></div></div>
 		  <div class="b-ball b-ball_i6"><div class="b-ball__right"></div><div class="b-ball__i"></div></div>
-		</i>
-		<i class="b-head-decor__inner b-head-decor__inner_n5">
+		</div>
+		<div class="b-head-decor__inner b-head-decor__inner_n5">
 		  <div class="b-ball b-ball_n1 b-ball_bounce" data-note="0"><div class="b-ball__right"></div><div class="b-ball__i"></div></div>
 		  <div class="b-ball b-ball_n2 b-ball_bounce" data-note="1"><div class="b-ball__right"></div><div class="b-ball__i"></div></div>
 		  <div class="b-ball b-ball_n3 b-ball_bounce" data-note="2"><div class="b-ball__right"></div><div class="b-ball__i"></div></div>
@@ -103,8 +103,8 @@ function template_yandex_garland_above()
 		  <div class="b-ball b-ball_i4"><div class="b-ball__right"></div><div class="b-ball__i"></div></div>
 		  <div class="b-ball b-ball_i5"><div class="b-ball__right"></div><div class="b-ball__i"></div></div>
 		  <div class="b-ball b-ball_i6"><div class="b-ball__right"></div><div class="b-ball__i"></div></div>
-		</i>
-		<i class="b-head-decor__inner b-head-decor__inner_n6">
+		</div>
+		<div class="b-head-decor__inner b-head-decor__inner_n6">
 		  <div class="b-ball b-ball_n1 b-ball_bounce" data-note="9"><div class="b-ball__right"></div><div class="b-ball__i"></div></div>
 		  <div class="b-ball b-ball_n2 b-ball_bounce" data-note="10"><div class="b-ball__right"></div><div class="b-ball__i"></div></div>
 		  <div class="b-ball b-ball_n3 b-ball_bounce" data-note="11"><div class="b-ball__right"></div><div class="b-ball__i"></div></div>
@@ -120,8 +120,8 @@ function template_yandex_garland_above()
 		  <div class="b-ball b-ball_i4"><div class="b-ball__right"></div><div class="b-ball__i"></div></div>
 		  <div class="b-ball b-ball_i5"><div class="b-ball__right"></div><div class="b-ball__i"></div></div>
 		  <div class="b-ball b-ball_i6"><div class="b-ball__right"></div><div class="b-ball__i"></div></div>
-		</i>
-		<i class="b-head-decor__inner b-head-decor__inner_n7">
+		</div>
+		<div class="b-head-decor__inner b-head-decor__inner_n7">
 		  <div class="b-ball b-ball_n1 b-ball_bounce" data-note="18"><div class="b-ball__right"></div><div class="b-ball__i"></div></div>
 		  <div class="b-ball b-ball_n2 b-ball_bounce" data-note="19"><div class="b-ball__right"></div><div class="b-ball__i"></div></div>
 		  <div class="b-ball b-ball_n3 b-ball_bounce" data-note="20"><div class="b-ball__right"></div><div class="b-ball__i"></div></div>
@@ -137,12 +137,22 @@ function template_yandex_garland_above()
 		  <div class="b-ball b-ball_i4"><div class="b-ball__right"></div><div class="b-ball__i"></div></div>
 		  <div class="b-ball b-ball_i5"><div class="b-ball__right"></div><div class="b-ball__i"></div></div>
 		  <div class="b-ball b-ball_i6"><div class="b-ball__right"></div><div class="b-ball__i"></div></div>
-		</i>
-	</i>
+		</div>
 	</div>
 </div>';
 }
 
 function template_yandex_garland_below()
+{
+}
+
+function template_yandex_garland_credits_above()
+{
+    global $context;
+
+    $context['copyrights']['mods'][] = '<a href="https://custom.simplemachines.org/mods/index.php?mod=3587">Yandex Garland</a>';
+}
+
+function template_yandex_garland_credits_below()
 {
 }

@@ -1,29 +1,49 @@
 <?xml version="1.0"?>
 <!DOCTYPE package-info SYSTEM "http://www.simplemachines.org/xml/package-info">
 <package-info xmlns="http://www.simplemachines.org/xml/package-info" xmlns:smf="http://www.simplemachines.org/">
-	<license>
-<!--
-* License - http://creativecommons.org/licenses/by-sa/3.0/ CC BY-SA 3.0
--->
-	</license>
 	<name>YandexGarland</name>
 	<id>Kapitoshka:YandexGarland</id>
 	<type>modification</type>
-	<version>1.3.3</version>
-	<install for="2.0 - 2.1.99">
-		<readme parsebbc="true">README.bbc</readme>
+	<version>1.3.4</version>
+	<!-- License: Creative Commons Attribution-ShareAlike 3.0 Unported (LICENSE.txt). -->
+	<install for="2.0 - 2.0.99">
+		<readme lang="russian" parsebbc="true">readme.russian.txt</readme>
+		<readme lang="russian-utf8" parsebbc="true">readme.russian-utf8.txt</readme>
+		<readme parsebbc="true">readme.english.txt</readme>
 		<database>install.php</database>
-		<require-dir name="Sources" destination="$boarddir" />
-		<require-dir name="Themes" destination="$boarddir" />
-		<code>hooks.php</code>	
+		<require-file name="Sources/Subs-YandexGarland.php" destination="$sourcedir" />
+		<require-file name="Themes/default/YandexGarland.template.php" destination="$themedir" />
+		<require-file name="Themes/default/css/garland.css" destination="$themedir/css/yandexgarland" />
+		<require-dir name="Themes/default/scripts/balls" destination="$themedir/scripts/yandexgarland" />
+		<require-dir name="Themes/default/images/balls" destination="$imagesdir/yandexgarland" />
+		<require-file name="Themes/default/languages/YandexGarland/YandexGarland.english.php" destination="$languagedir/YandexGarland" />
+		<require-file name="Themes/default/languages/YandexGarland/YandexGarland.russian.php" destination="$languagedir/YandexGarland" />
+		<require-file name="Themes/default/languages/YandexGarland/YandexGarland.russian-utf8.php" destination="$languagedir/YandexGarland" />
+		<code>hooks.php</code>
+		<redirect url="$scripturl?action=admin;area=modsettings;sa=general" timeout="1000" />
+	</install>
+	<install for="2.1 - 2.1.99">
+		<readme lang="russian" parsebbc="true">readme.russian-utf8.txt</readme>
+		<readme parsebbc="true">readme.english.txt</readme>
+		<database>install.php</database>
+		<require-file name="Sources/Subs-YandexGarland.php" destination="$sourcedir" />
+		<require-file name="Themes/default/YandexGarland.template.php" destination="$themedir" />
+		<require-file name="Themes/default/css/garland.css" destination="$themedir/css/yandexgarland" />
+		<require-dir name="Themes/default/scripts/balls" destination="$themedir/scripts/yandexgarland" />
+		<require-dir name="Themes/default/images/balls" destination="$imagesdir/yandexgarland" />
+		<require-file name="Themes/default/languages/YandexGarland/YandexGarland.english.php" destination="$languagedir/YandexGarland" />
+		<require-file name="SMF_2.1/Themes/default/languages/YandexGarland/YandexGarland.russian.php" destination="$languagedir/YandexGarland" />
+		<code>hooks.php</code>
+		<credits url="https://github.com/realdigger/SMF-Yandex-Garland" license="CC BY-SA 3.0" licenseurl="https://creativecommons.org/licenses/by-sa/3.0/" copyright="mamavrn.ru">Yandex Garland</credits>
 		<redirect url="$scripturl?action=admin;area=modsettings;sa=general" timeout="1000" />
 	</install>
 	<uninstall for="2.0 - 2.1.99">
-		<code>hooks.php</code>	
+		<code>hooks.php</code>
 		<remove-file name="$sourcedir/Subs-YandexGarland.php" />
 		<remove-file name="$themedir/YandexGarland.template.php" />
-		<remove-file name="$themedir/css/garland.css" />
-		<remove-dir name="$themedir/scripts/balls" />
-		<remove-dir name="$themedir/images/balls" />
+		<remove-dir name="$themedir/css/yandexgarland" />
+		<remove-dir name="$themedir/scripts/yandexgarland" />
+		<remove-dir name="$imagesdir/yandexgarland" />
+		<remove-dir name="$languagedir/YandexGarland" />
 	</uninstall>
 </package-info>

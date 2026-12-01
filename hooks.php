@@ -1,10 +1,20 @@
 <?php
 
-if (file_exists(dirname(__FILE__) . '/SSI.php') && !defined('SMF')) {
-    require_once(dirname(__FILE__) . '/SSI.php');
-} elseif (!defined('SMF')) {
-    exit('<b>Error:</b> Cannot install - please verify you put this in the same place as SMF\'s index.php.');
+/**
+ * YandexGarland — Register and remove the integration hooks in Package Manager
+ *
+ * @package YandexGarland
+ * @version 1.3.4
+ * @copyright mamavrn.ru
+ * @link https://github.com/realdigger/SMF-Yandex-Garland
+ * @license https://creativecommons.org/licenses/by-sa/3.0/ CC BY-SA 3.0
+ */
+
+if (!defined('SMF')) {
+    die('Hacking attempt...');
 }
+
+global $context;
 
 $hooks = array(
     'integrate_pre_include' => '$sourcedir/Subs-YandexGarland.php',

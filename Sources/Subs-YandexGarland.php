@@ -4,7 +4,7 @@
  * YandexGarland — SMF integration and settings
  *
  * @package YandexGarland
- * @version 1.3.4
+ * @version 1.3.5
  * @copyright mamavrn.ru
  * @link https://github.com/realdigger/SMF-Yandex-Garland
  * @license https://creativecommons.org/licenses/by-sa/3.0/ CC BY-SA 3.0
@@ -51,7 +51,7 @@ function garland_load_theme()
     $theme_url = $smcFunc['htmlspecialchars'](rtrim($settings['default_theme_url'], '/'), ENT_QUOTES);
     $script_url = $theme_url . '/scripts/yandexgarland/balls/';
     $context['html_headers'] .= '
-        <link rel="stylesheet" type="text/css" href="' . $theme_url . '/css/yandexgarland/garland.css" />
+        <link rel="stylesheet" type="text/css" href="' . $theme_url . '/css/yandexgarland/garland.css?v=1.3.5" />
         <script type="text/javascript" defer="defer" src="' . $script_url . 'newyear.js"></script>';
 
     $context['yandex_garland'] = array(

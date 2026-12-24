@@ -1,4 +1,4 @@
-/* YandexGarland 1.3.4. See LICENSE for the upstream JavaScript license. */
+/* YandexGarland 1.3.5. See LICENSE for the upstream JavaScript license. */
 (function () {
     'use strict';
 

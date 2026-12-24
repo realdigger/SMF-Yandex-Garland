@@ -1,4 +1,4 @@
-[b]YandexGarland 1.3.4[/b]
+[b]YandexGarland 1.3.5[/b]
 
 Adds a musical holiday garland to the forum. Activate audio with a click or a supported key before playing notes by hovering over the ornaments.
 

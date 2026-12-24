@@ -4,7 +4,7 @@
  * YandexGarland — Initialize missing settings during package installation
  *
  * @package YandexGarland
- * @version 1.3.4
+ * @version 1.3.5
  * @copyright mamavrn.ru
  * @link https://github.com/realdigger/SMF-Yandex-Garland
  * @license https://creativecommons.org/licenses/by-sa/3.0/ CC BY-SA 3.0

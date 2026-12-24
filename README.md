@@ -4,7 +4,7 @@
 [![SMF2.1](https://img.shields.io/badge/SMF-2.1-blue.svg?style==flat)](https://simplemachines.org)
 ![Hooks](https://img.shields.io/badge/hooks%20only-✓-blue.svg?style==flat)
 
-# SMF Yandex Garland mod 1.3.4
+# SMF Yandex Garland mod 1.3.5
 * **Author:** [mamavrn.ru](http://mamavrn.ru)
 * **License:** Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)
 * **Compatible with:** SMF 2.0, SMF 2.1   
